@@ -1,0 +1,1 @@
+This is just a repository of me learning code. I am very novice to coding and working to get better and learn.
